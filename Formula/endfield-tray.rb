@@ -1,10 +1,10 @@
 class EndfieldTray < Formula
   desc "Compact Endfield-inspired floating taskbar for KDE Plasma 6 Wayland"
   homepage "https://github.com/hhdtc/EndfieldTray"
-  url "https://github.com/hhdtc/EndfieldTray/releases/download/v0.1.22/endfield-tray-v0.1.22-x86_64-linux.tar.gz"
-  sha256 "eb3121e0891ad0b128441d64071561fc12425a61f3adf6a2f9b62c151cfe6d48"
+  url "https://github.com/hhdtc/EndfieldTray/releases/download/v0.1.23/endfield-tray-v0.1.23-x86_64-linux.tar.gz"
+  sha256 "4cf2bd88e87acc846848eb9da9b7b3d4b99ae65062ed0e18d11634719e6d0b92"
   license "MIT"
-  version "0.1.22"
+  version "0.1.23"
 
   def install
     bin.install "endfield-tray"
