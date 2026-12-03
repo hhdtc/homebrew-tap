@@ -1,8 +1,8 @@
 class Lnreadertui < Formula
   desc "Terminal reader for bilinovel.net light novels: search, download as EPUB, read with auto progress"
   homepage "https://github.com/hhdtc/LNReaderTUI"
-  url "https://github.com/hhdtc/LNReaderTUI/archive/refs/tags/v1.1.10.tar.gz"
-  sha256 "d8171036bf4a6b045bd435c790727494290a48f4b945cb4294265e485e109008"
+  url "https://github.com/hhdtc/LNReaderTUI/archive/refs/tags/v1.1.12.tar.gz"
+  sha256 "6c011ccd081689a2c807a1d18e86ba5ad9eac4d7fcfba87207094146106f9d2e"
   license "MIT"
   depends_on "go" => :build
 
