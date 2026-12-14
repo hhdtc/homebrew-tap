@@ -28,3 +28,17 @@ brew upgrade endfield-tray
 ```bash
 brew install lnreadertui
 ```
+
+## R3 Code (CachyOS preview, x86-64)
+
+Install a Vulkan driver for your GPU, then run:
+
+```sh
+sudo pacman -S --needed python git webkit2gtk-4.1 gst-plugins-base libxkbcommon-x11 vulkan-icd-loader
+brew install hhdtc/tap/r3code
+r3code
+```
+
+The [Linux source and build instructions](https://github.com/hhdtc/r3code/tree/9d1d1482789b970d21efbde7afe462fe6d2efd12)
+correspond to this preview. The package includes the Rust server and Linux GPUI runtime.
+Install your preferred agent CLI separately.
