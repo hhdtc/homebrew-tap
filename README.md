@@ -39,6 +39,6 @@ brew install hhdtc/tap/r3code
 r3code
 ```
 
-The [Linux source and build instructions](https://github.com/hhdtc/r3code/tree/9d1d1482789b970d21efbde7afe462fe6d2efd12)
+The [Linux source and build instructions](https://github.com/hhdtc/r3code/tree/8a25606526c57aa847afbc2a6c9831dca96eb312)
 correspond to this preview. The package includes the Rust server and Linux GPUI runtime.
 Install your preferred agent CLI separately.

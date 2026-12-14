@@ -1,9 +1,9 @@
 class R3code < Formula
   desc "Native GPUI coding agent desktop client for Linux"
-  homepage "https://github.com/hhdtc/r3code/tree/9d1d1482789b970d21efbde7afe462fe6d2efd12"
-  url "https://raw.githubusercontent.com/hhdtc/r3code/097a4dd6343b521c14cc1f3d7dd139df0404aaee/r3code-linux-x86_64.tar.gz"
-  version "0.1.11-linux.1"
-  sha256 "9de3143a30bb5c46e1892110d8de80b362e79f91813ac8479c86ae20c1a10609"
+  homepage "https://github.com/hhdtc/r3code/tree/8a25606526c57aa847afbc2a6c9831dca96eb312"
+  url "https://raw.githubusercontent.com/hhdtc/r3code/8cecd12b34fabef8a5449bb3c4f1d6fdf3d6d261/r3code-linux-x86_64.tar.gz"
+  version "0.1.11-linux.2"
+  sha256 "a6bf8d9d719ced65b2dd94ef01c5671a6af923842b178619452b8e2174605877"
   license "AGPL-3.0-only"
 
   depends_on arch: :x86_64
